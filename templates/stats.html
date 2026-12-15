@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% set active = 'stats' %}
+{% block title %}Statistics — The Verdict{% endblock %}
+{% block content %}
+<header class="page-head"><h1 data-i18n="stats.title">The numbers</h1><p class="muted" data-i18n="stats.sub">Calculated live from the database, every time you open this page.</p></header>
+<div id="stats"><p class="state" data-i18n="stats.loading">Loading statistics&hellip;</p></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/stats.js') }}"></script>{% endblock %}

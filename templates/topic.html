@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Topic — The Verdict{% endblock %}
+{% block body_attrs %}data-topic-id="{{ topic_id }}"{% endblock %}
+{% block content %}
+<article id="topic" class="topic"><p class="state" data-i18n="topic.loading">Loading topic&hellip;</p></article>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/topic.js') }}"></script>{% endblock %}

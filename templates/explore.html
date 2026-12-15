@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% set active = 'explore' %}
+{% block title %}The docket — The Verdict{% endblock %}
+{% block content %}
+<header class="page-head"><h1 data-i18n="explore.title">The docket</h1><p class="muted" data-i18n="explore.sub">Every case on file. Filter by category, search, or sort by who has been heard most.</p></header>
+
+<div class="controls">
+  <div class="field">
+    <label for="search" data-i18n="explore.search">Search</label>
+    <input id="search" type="search" placeholder="Search topics" data-i18n-ph="explore.searchPh" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="sort" data-i18n="explore.sort">Sort by</label>
+    <select id="sort">
+      <option value="newest" data-i18n="sort.newest">Newest</option>
+      <option value="popular" data-i18n="sort.popular">Most heard</option>
+    </select>
+  </div>
+</div>
+<div class="pills" id="pills" role="group" aria-label="Categories"></div>
+
+<p class="muted count" id="count" role="status" aria-live="polite"></p>
+<ol class="rows" id="list"><li class="state" data-i18n="loading">Loading&hellip;</li></ol>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/explore.js') }}"></script>{% endblock %}

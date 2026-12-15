@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set active = 'home' %}
+{% block title %}The Verdict — Overrated or underrated?{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero__text">
+    <p class="chip"><i></i><span data-i18n="hero.chip">No accounts. One vote each.</span></p>
+    <h1 data-i18n-html="hero.h1">Is it <span class="over">overrated</span> or <span class="under">underrated</span>?</h1>
+    <p class="hero__intro" data-i18n="hero.intro">Everything gets argued about. Here it gets weighed. Pick a case, cast one vote, and watch the scale tip toward the public verdict.</p>
+    <p class="hero__cta"><a class="btn btn--light" href="/explore" data-i18n="hero.open">Open the docket</a> <a class="btn btn--ghost" href="/submit" data-i18n="hero.file">File a case</a></p>
+  </div>
+  <div class="hero__scale" id="hero-scale" aria-hidden="true"></div>
+</section>
+
+<section id="featured" aria-live="polite"><p class="state" data-i18n="home.loadingCase">Loading the case of the day&hellip;</p></section>
+
+<div class="split">
+  <section class="split__main" aria-labelledby="recent-h">
+    <h2 class="eyebrow" id="recent-h" data-i18n="home.recent">Recent filings</h2>
+    <ol class="rows" id="recent"><li class="state" data-i18n="loading">Loading&hellip;</li></ol>
+    <p class="more"><a href="/explore" data-i18n="home.browse">Browse the full docket &rarr;</a></p>
+  </section>
+  <section class="split__side" aria-labelledby="pop-h">
+    <h2 class="eyebrow" id="pop-h" data-i18n="home.popular">Most heard</h2>
+    <ol class="rows rows--compact" id="popular"><li class="state" data-i18n="loading">Loading&hellip;</li></ol>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/home.js') }}"></script>{% endblock %}
