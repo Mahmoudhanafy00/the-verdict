@@ -234,7 +234,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
   .hero { border-radius: var(--r-hero); margin-top: 16px; }
   .catrow__n { font-size: .82rem; }
 }
-@media (prefers-reduced-motion: reduce) { .scale__beam, .scale__pan, .btn, .ballot__btn, .row__link { transition: none; } }
 
 /* ---------- Court theme: ticker, case tabs, docket numbers, rubber stamps ---------- */
 .ticker { background: var(--hero-bg); color: #fff; overflow: hidden; white-space: nowrap; font: 700 .72rem/1 'Space Mono', ui-monospace, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; }
@@ -258,7 +257,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 .docket { font: 700 .78rem/1.4 'Space Mono', ui-monospace, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--over-ink); }
 .docket span { color: var(--muted); padding: 0 4px; }
 .court .eyebrow::after { content: ""; flex: 1; border-top: 2px dashed var(--line); margin-inline-start: 6px; }
-@media (prefers-reduced-motion: reduce) { .ticker__track { animation: none; } .stamp { transition: none; } }
 
 
 /* ---------- Header tools (language + theme) ---------- */

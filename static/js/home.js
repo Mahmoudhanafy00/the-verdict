@@ -9,7 +9,7 @@
     let i = 0;
     const swing = () => tiltScale(svg, tilts[i++ % tilts.length]);
     requestAnimationFrame(() => requestAnimationFrame(swing));
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(swing, 2600);
+    setInterval(swing, 2600);
   }
 
   try {
